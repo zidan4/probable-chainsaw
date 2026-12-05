@@ -1,5 +1,5 @@
 from sklearn.ensemble import RandomForestClassifier
-from sklearn.metrics import accuracy_score, classification_report 
+from sklearn.metrics import accuracy_score, classification_report
 
 # Train model
 model = RandomForestClassifier(n_estimators=100, random_state=42)
