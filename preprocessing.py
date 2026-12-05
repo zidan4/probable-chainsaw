@@ -1,5 +1,5 @@
 from sklearn.model_selection import train_test_split
-from sklearn.preprocessing import LabelEncoder, StandardScaler
+from sklearn.preprocessing import LabelEncoder, StandardScaler 
 
 # Convert categorical variables
 df["Churn"] = df["Churn"].map({"Yes": 1, "No": 0})
